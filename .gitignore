@@ -1,0 +1,55 @@
+# Unreal Engine generated output
+Binaries/
+Builds/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+Content/Developers/
+
+# Unreferenced bootstrap map and editor-local defaults
+Content/Legacy_Bootstrap.umap
+Content/Legacy_Bootstrap_HLOD0_Instancing.uasset
+Content/__ExternalActors__/Legacy_Bootstrap/
+Content/__ExternalObjects__/Legacy_Bootstrap/
+Config/DefaultEditor.ini
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# Generated IDE files
+.vsconfig
+.idea/
+.vs/
+.vscode/
+*.sln
+*.slnx
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Web rewrite and local toolchain are intentionally not published
+WebGL/
+Tools/
+
+# Local agent and machine configuration
+.agents/
+.codex/
+
+# Local-only implementation brief; it must never be published
+QuarterRun_Codex_Execution_Spec.md
+
+# Python, Blender, OS and editor temporary files
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+*.blend@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
